@@ -943,6 +943,64 @@ details.hinkt .hk{margin-top:10px;color:var(--mute)}details.hinkt .hk b{font:600
   .lz-idx button{display:block;width:100%;text-align:left;background:none;border:0;padding:7px 0 7px 16px;margin-left:-1px;border-left:2px solid transparent;font:500 15px var(--fd);color:var(--mute);cursor:pointer;transition:color .2s,border-color .2s}
   .lz-idx button:hover{color:var(--ink)}.lz-idx button.seen{color:var(--ink2)}.lz-idx button.on{color:var(--ink);border-left-color:var(--lc)}}
 @media (max-width:899px){.lz-nav{position:sticky;bottom:calc(74px + env(safe-area-inset-bottom));z-index:5;padding:8px;margin:14px -8px 0;border-radius:16px;background:color-mix(in srgb,var(--bg) 94%,transparent);border:1px solid var(--rule)}}
+
+/* ===== Zusatzthemen: Auswahl ===== */
+.optp{margin:8px 0 34px;padding:clamp(18px,3vw,26px);border-radius:20px;background:radial-gradient(90% 60% at 0% 0%,color-mix(in srgb,var(--red) calc(var(--nz,1)*10%),transparent),transparent 70%),var(--sf);border:1px solid color-mix(in srgb,var(--red) 30%,var(--rule))}
+.optp.first{box-shadow:0 0 40px -16px color-mix(in srgb,var(--red) calc(var(--nz,1)*60%),transparent)}
+.optp h3{font:700 clamp(20px,2.4vw,26px)/1.2 var(--fd);margin:0 0 6px}.optp .sub{margin:0 0 16px;max-width:60ch}
+.optc{display:grid;gap:12px}@media (min-width:640px){.optc{grid-template-columns:1fr 1fr}}
+.optb{position:relative;display:flex;align-items:center;gap:14px;text-align:left;padding:12px 48px 12px 12px;border-radius:16px;background:var(--bg);border:1px solid var(--rule2);color:var(--ink);cursor:pointer;font:inherit;transition:border-color .25s,background .25s,transform .15s}
+.optb:active{transform:scale(.985)}
+.optb .optic{flex:none;width:96px;height:52px;border-radius:10px;background:color-mix(in srgb,var(--ac) 8%,transparent);display:block;padding:2px}.optb .ic{display:block;width:100%;height:100%;overflow:visible}.optb .ic-g{display:none}
+.optb .optt{display:flex;flex-direction:column;gap:2px}.optb b{font:650 17px var(--fd)}.optb small{font:italic 14px/1.35 var(--fs);color:var(--mute)}
+.optb .optk{position:absolute;right:14px;top:50%;width:24px;height:24px;margin-top:-12px;border-radius:7px;border:1.6px solid var(--rule2);transition:background .2s,border-color .2s}
+.optb .optk::after{content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border-right:2.4px solid var(--bg);border-bottom:2.4px solid var(--bg);transform:rotate(45deg) scale(.4);opacity:0;transition:transform .25s cubic-bezier(.2,0,0,1),opacity .2s}
+.optb.on{border-color:color-mix(in srgb,var(--ac) 70%,transparent);background:color-mix(in srgb,var(--ac) 9%,var(--bg))}
+.optb.on .optk{background:var(--ac);border-color:var(--ac)}.optb.on .optk::after{opacity:1;transform:rotate(45deg) scale(1)}
+.optf{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.optline{margin:-4px 0 24px;color:var(--mute);font:italic 15px var(--fs)}.optline .lnk{font:600 15px var(--fd);font-style:normal;color:var(--ink2);min-height:44px}
+.tile.optch{cursor:pointer;font:inherit;text-align:left;color:var(--ink);justify-content:center;border-style:dashed;background:transparent}
+/* Sortieren in drei Kästen */
+.s2-b.n3{grid-template-columns:repeat(3,1fr)}.s2-b.n3 .btn{padding-left:8px;padding-right:8px;justify-content:center}
+/* ===== Platon: Seelenwagen (Kräfte) ===== */
+.swg svg,.myth svg,.perf svg{display:block;width:100%;max-width:720px;height:auto;border-radius:16px;background:var(--sf);border:1px solid var(--rule)}
+.swa,.swcourse{transform-box:view-box;transform-origin:150px 120px}
+.swline,.swhead{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:stroke .35s}
+.hm .swline,.hm .swhead{stroke:var(--ink)}.hb .swline,.hb .swhead{stroke:var(--ink2);stroke-dasharray:none}
+svg[data-s="zieht"] .hb .swline,svg[data-s="zieht"] .hb .swhead{stroke:var(--red)}
+svg[data-s="lenkt"] .swline,svg[data-s="lenkt"] .swhead{stroke:var(--ac)}
+.swcl{stroke:var(--rule2);stroke-width:1.6;stroke-dasharray:5 7;transition:stroke .35s}svg[data-s="zieht"] .swcl{stroke:color-mix(in srgb,var(--red) 70%,transparent)}
+.swlk{fill:var(--ac);stroke:var(--sf);stroke-width:3;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--ac) calc(var(--nz,1)*80%),transparent))}
+.swt{font:500 14px var(--fd);fill:var(--mute)}.swt.acc{fill:var(--ac);font-weight:650}.swt.dim{font-size:13px;opacity:.75}.swt.lm,.swt.lb{fill:var(--ink);font-weight:600}
+.swctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.swctl .btn.on{border-color:var(--ac)}
+.swcap{margin:10px 0 0;font-size:16px;color:var(--ink2);min-height:3em}
+/* ===== Platon: Mythos als Schema ===== */
+.mg{transition:opacity .5s ease}.myth svg .m3,.myth svg .m4{opacity:0}.myth svg.s3 .m3,.myth svg.s4 .m3,.myth svg.s4 .m4{opacity:1}
+.mya{fill:none;stroke:color-mix(in srgb,var(--ac) 55%,transparent);stroke-width:1.6}
+.myin{fill:var(--ac);transform-box:fill-box;transform-origin:center}
+.myth svg.s1 .myin{animation:myGive .7s cubic-bezier(.2,0,0,1) both;animation-delay:calc(.12s + var(--k)*.16s)}
+@keyframes myGive{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+.mysep{stroke:var(--rule);stroke-width:1.2}
+.myh{fill:none;stroke:var(--ink2);stroke-width:2;stroke-dasharray:5 5;transition:stroke .4s,fill .4s}.myth svg.s2 .myh{stroke:var(--red)}
+.myth svg.s3 .myh,.myth svg.s4 .myh{stroke:var(--ink);stroke-dasharray:none;fill:color-mix(in srgb,var(--ink) 12%,transparent)}
+.myq{transition:opacity .3s}.myth svg.s3 .myq,.myth svg.s4 .myq,.myth svg.s1 .myq{opacity:0}
+.myf{fill:color-mix(in srgb,var(--ac) 30%,transparent);stroke:var(--ac);stroke-width:1.6}
+.myh2{fill:color-mix(in srgb,var(--ink) 12%,transparent);stroke:var(--ink);stroke-width:2}.mybond{fill:none;stroke:var(--ac);stroke-width:2.4}
+.myb{margin-top:12px}.myd{display:flex;gap:6px;margin-bottom:8px}.myd i{width:22px;height:3px;border-radius:2px;background:var(--rule2);transition:background .3s}.myd i.on{background:var(--ac)}
+.myt{font:700 19px var(--fd);margin:0 0 4px}.myx{margin:0 0 12px;color:var(--ink2);font-size:16.5px;min-height:4.6em}
+/* ===== Rousseau: Perfektibilität ===== */
+.perfseg{display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--sf);border:1px solid var(--rule);margin-bottom:10px}
+.perfseg button{border:0;background:none;color:var(--mute);font:600 15px var(--fd);padding:8px 14px;border-radius:9px;cursor:pointer;min-height:40px}.perfseg button.on{background:color-mix(in srgb,var(--ac) 18%,transparent);color:var(--ink)}
+.pax{fill:none;stroke:var(--rule2);stroke-width:1.4}
+.pt{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:1 1}.pT{stroke:var(--mute)}.pM{stroke:var(--ac);filter:drop-shadow(0 0 5px color-mix(in srgb,var(--ac) calc(var(--nz,1)*70%),transparent))}
+.pdip{fill:var(--red);stroke:var(--sf);stroke-width:2;transition:opacity .4s}
+.tile .tk{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+.tile.optch{grid-column:1/-1;min-height:0;padding:14px 16px;flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:12px}
+
+
+@media (max-width:600px){.swg .swt,.myth .swt{font-size:22px}.swg .swt.dim,.myth .swt.dim{font-size:19px}
+  .swg .rl{text-anchor:end;transform:translateX(112px)}.perf .swt{font-size:19px}.perf .pax2{display:none}}
+@media (max-width:600px){.swg .swk{display:none}}
 </style>
 </head>
 <body>
@@ -957,7 +1015,7 @@ details.hinkt .hk{margin-top:10px;color:var(--mute)}details.hinkt .hk b{font:600
 </nav>
 <div id="fx" aria-hidden="true"></div>
 <div class="curtain" aria-hidden="true"><div class="ct"></div><div class="cb"></div></div>
-<!-- Stand: 11.12.2026 07:42 -->
+<!-- Stand: 11.12.2026 09:01 -->
 <script>/* ================= KERN: Zahlen, Polynome, Termparser ================= */
 var MIN="−";
 function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t}return a||1}
@@ -1983,6 +2041,130 @@ var cards=[
 cards.forEach(function(c){var sk=SK.filter(function(s){return s.id===c.ic})[0];if(sk){if(!c.ac)c.ac=sk.c[0];if(!c.more)c.more="#/t/"+sk.id}});
 window.LZ={kicker:"Für Faule",title:"Das Wichtigste in acht Minuten",lede:"Eine Karte pro Gedanke: worum es geht, ein Beispiel und die Falle, in die fast alle tappen.",cards:cards}})();
 
+/* ================= ZUSATZTHEMEN: Platon und Rousseau =================
+   Wählbar auf der Karte, gespeichert unter ph_opt. applyOpt() hängt die Inhalte an Karteikarten, Generalprobe,
+   Spickzettel und „Für Faule“ an oder nimmt sie wieder heraus. Die drei Kernpositionen bleiben immer. */
+var XSK=[
+ {id:"platon",x:1,t:"Platon",k:"Die Seele als das Eigentliche",w:"Dialoge „Protagoras“, „Politeia“ und „Phaidros“, 4. Jahrhundert v. Chr.",c:["#e3c79b","#7a5a2e"],min:20,part:6,
+  kern:"Der Mensch ist vor allem seine Seele. In ihr sollen Vernunft, Mut und Begierde zusammenspielen, und die Vernunft soll lenken.",
+  auf:["Stelle Platons Bild vom Menschen dar.","Erläutere das Gleichnis vom Seelenwagen.","Vergleiche den Prometheus-Mythos mit Gehlens Bild vom Mängelwesen."],
+  ana:{t:"Der Seelenwagen",s:"Ein Wagenlenker fährt mit zwei geflügelten Pferden. Das eine ist edel und folgt willig, das andere ist wild und zieht zur Seite. Der Lenker ist die Vernunft, das edle Pferd der Mut, das wilde die Begierde.",h:"Bei Platon kann die Vernunft mit Hilfe des Muts wirklich lenken. Bei Scheler ist der Geist dagegen ohnmächtig und lenkt die Energie des Drangs nur um."},
+  namen:[["Sokrates","Hauptfigur der Dialoge, durch ihn spricht meist Platons eigene Sicht."],["Protagoras","Platon lässt ihn im gleichnamigen Dialog den Mythos von Prometheus und Epimetheus erzählen."],["Phaidon","Dialog, in dem der Körper als Gefängnis der Seele erscheint."]],
+  feh:[["Den Mythos als Platons eigene Rede ausgeben","Erzählt wird er von der Figur Protagoras. Schreib also: Platon lässt Protagoras erzählen."],["Die Begierde für böse halten","Sie gehört dazu, sie soll nur nicht herrschen. Gerecht ist die Seele, wenn jeder Teil seine Aufgabe erfüllt."],["Seele mit Denken gleichsetzen","Die Seele ist bei Platon der unsterbliche Kern des Menschen, das Denken ist nur einer ihrer drei Teile."]],
+  mer:"Seele vor Körper, Vernunft lenkt Mut und Begierde, im Mythos Feuer und Technik, dann Scham und Recht."},
+ {id:"rousseau",x:1,t:"Jean-Jacques Rousseau",k:"Frei und lernfähig ohne Ende",w:"„Abhandlung über den Ursprung und die Grundlagen der Ungleichheit unter den Menschen“, 1755",c:["#8fd48a","#2d6b28"],min:20,part:7,
+  kern:"Das Tier ist eine Maschine der Natur, der Mensch ein freies Wesen, das sich vervollkommnen kann. Verdorben wird er erst durch die Gesellschaft.",
+  auf:["Erläutere, worin Rousseau den Unterschied zwischen Mensch und Tier sieht.","Erkläre den Begriff der Perfektibilität.","Vergleiche Rousseaus Bild vom Menschen mit dem Gehlens."],
+  ana:{t:"Eine Leiter nach oben und nach unten",s:"Das Tier steht auf seiner Stufe und bleibt dort. Der Mensch hat eine Leiter, die in beide Richtungen führt: Er kann klettern wie kein anderes Wesen, aber auch tiefer fallen als jedes Tier.",h:"Rousseau meint nicht, dass der Mensch fällt, weil er schlecht ist. Erst Vergleich, Eigentum und Gesellschaft bringen ihn zum Absturz."},
+  namen:[["Zweiter Diskurs","So nennt man die Abhandlung über die Ungleichheit von 1755 kurz."],["Hobbes","Gegenspieler: Für Hobbes ist der Naturzustand ein Krieg aller gegen alle, für Rousseau eher friedlich."],["Gehlen","Sieht wie Rousseau einen Menschen ohne feste Instinkte, zieht aber den umgekehrten Schluss."]],
+  feh:[["Den Verstand als Unterschied nennen","Rousseau sagt ausdrücklich: Nicht der Verstand, sondern die Freiheit und die Perfektibilität unterscheiden den Menschen."],["Perfektibilität nur positiv sehen","Sie ist Quelle des Fortschritts und zugleich des Unglücks. Der Mensch kann tiefer fallen als jedes Tier."],["Den Naturzustand für Geschichte halten","Rousseau nennt ihn selbst eine Vermutung, die man vielleicht nie so vorgefunden hat. Er ist ein Gedankenexperiment."]],
+  mer:"Tier ist Maschine, Mensch frei und perfektibel, Selbstliebe gegen Eigenliebe, Gesellschaft verdirbt."}];
+
+var XPARTS=[{name:"Platon",items:[
+  {t:"Seele und Körper",d:"Für Platon ist der Mensch vor allem seine Seele. Sie ist unsterblich und war schon vor der Geburt da. Der Körper ist nur ihre zeitweilige Hülle, im „Phaidon“ sogar ihr Gefängnis. Wer gut leben will, sorgt zuerst für die Seele.",b:"Platon versteht den Menschen dualistisch: Die unsterbliche Seele ist sein eigentliches Selbst, der Körper nur ihre vergängliche Hülle."},
+  {t:"Die drei Teile der Seele",d:"In der „Politeia“ unterscheidet Platon die Vernunft (das Denkende), den Mut (das Eifrige, Zornige, Ehrliebende) und die Begierde (Hunger, Durst, Lust, Besitz). Gerecht ist ein Mensch, wenn die Vernunft herrscht, der Mut ihr hilft und die Begierde sich fügt.",b:"Nach Platon besteht die Seele aus drei Teilen, die nur dann im Einklang sind, wenn die Vernunft führt."},
+  {t:"Der Seelenwagen",d:"Im „Phaidros“ vergleicht Platon die Seele mit einem Gespann: Ein Lenker fährt mit zwei geflügelten Pferden, einem edlen und einem wilden. Nur wenn der Lenker die Zügel hält, kommt der Wagen voran.",b:"Das Gleichnis vom Seelenwagen veranschaulicht, dass die Vernunft die widerstrebenden Kräfte im Menschen lenken muss."},
+  {t:"Der Prometheus-Mythos",k:"Hier liegt die Brücke zu Gehlen, fast jede Vergleichsaufgabe mit Platon zielt darauf.",d:"Im „Protagoras“ erzählt die Figur Protagoras: Epimetheus verteilt an die Tiere Schnelligkeit, Stärke, Fell, Hufe und Krallen. Für den Menschen bleibt nichts, er steht nackt und unbewaffnet da. Prometheus stiehlt deshalb den Göttern das Feuer und das handwerkliche Können. Weil die Menschen damit noch nicht zusammenleben können, schickt Zeus allen Scham und Recht.",b:"Der Mythos zeigt den Menschen als von Natur aus schlecht ausgestattet, der seine Mängel durch Technik und eine politische Ordnung ausgleicht."},
+  {t:"Vergleich mit Gehlen",d:"Der Mythos klingt wie eine frühe Fassung des Mängelwesens: Der Mensch ist schlechter ausgestattet als die Tiere und gleicht das durch Technik aus, Scham und Recht übernehmen die Rolle der Institutionen. Der Unterschied: Bei Platon kommen die Ausgleiche als Geschenk der Götter, bei Gehlen schafft der Mensch sie selbst durch Handeln.",b:"Ähnlich wie Gehlen beschreibt der Mythos den Menschen als Mängelwesen, doch während der Mensch bei Gehlen seine Kultur selbst schafft, erhält er sie bei Platon von den Göttern."},
+  {t:"Vergleich mit Scheler",d:"Platons Vernunft erinnert an Schelers Geist: Beide stellen etwas über die Triebe. Bei Platon kann die Vernunft im Bund mit dem Mut wirklich herrschen. Bei Scheler ist der Geist ohnmächtig und lenkt die Energie des Drangs nur um.",b:"Während Platons Vernunft die Triebe tatsächlich beherrschen kann, ist Schelers Geist von sich aus ohnmächtig."}]},
+ {name:"Rousseau",items:[
+  {t:"Rousseau und sein Text",d:"Jean-Jacques Rousseau (1712 bis 1778) schreibt 1755 die „Abhandlung über den Ursprung und die Grundlagen der Ungleichheit unter den Menschen“, kurz den zweiten Diskurs. Er denkt sich einen Naturzustand aus, den Menschen ohne Gesellschaft, um zu sehen, was an ihm Natur ist und was erst die Gesellschaft gemacht hat.",b:"Rousseau entwirft den Naturzustand als Gedankenexperiment, um das Natürliche am Menschen vom Gesellschaftlichen zu trennen."},
+  {t:"Das Tier als Maschine",d:"In jedem Tier sieht Rousseau eine kunstvolle Maschine: Die Natur steuert alles über den Instinkt. Eine Taube würde neben einer Schale mit bestem Fleisch verhungern, eine Katze auf einem Haufen Obst oder Körner, obwohl beide davon leben könnten.",b:"Das Tier folgt nach Rousseau ganz seinem Instinkt, die Natur handelt in ihm."},
+  {t:"Der Mensch als freies Wesen",k:"Das ist Rousseaus Antwort auf die Frage nach dem Unterschied zum Tier.",d:"Auch den Menschen bewegt die Natur, aber er kann zustimmen oder widerstehen. Er ist ein frei handelndes Wesen. Darin, und nicht im Verstand, sieht Rousseau den Unterschied zum Tier.",b:"Rousseau bestimmt den Menschen als frei handelndes Wesen, das den Antrieben der Natur zustimmen oder widerstehen kann."},
+  {t:"Perfektibilität",d:"Sicher unterscheidet den Menschen vom Tier die Fähigkeit, sich zu vervollkommnen. Ein Tier ist nach wenigen Monaten, was es sein Leben lang bleibt, seine Art nach tausend Jahren, was sie im ersten Jahr war. Der Mensch kann sich immer weiter entwickeln, aber auch tiefer fallen als jedes Tier. Die Fähigkeit ist Quelle seines Fortschritts und seines Unglücks.",b:"Die Perfektibilität macht den Menschen offen für Entwicklung, ist nach Rousseau aber zugleich die Quelle seines Unglücks."},
+  {t:"Selbstliebe und Eigenliebe",d:"Im Naturzustand hat der Mensch Selbstliebe (amour de soi): Er sorgt für sich, so weit er es braucht, und Mitleid hält ihn davon ab, anderen unnötig zu schaden. In der Gesellschaft entsteht Eigenliebe (amour propre): Man vergleicht sich und will besser dastehen als die anderen. Daraus wachsen Neid, Ungleichheit und Abhängigkeit.",b:"Erst in der Gesellschaft wird aus der natürlichen Selbstliebe die vergleichende Eigenliebe, die Ungleichheit hervorbringt."},
+  {t:"Vergleich mit Gehlen",d:"Beide sehen den Menschen als nicht durch Instinkte festgelegt. Gehlen folgert daraus, dass er Institutionen braucht, um nicht unterzugehen. Rousseau sieht in der Gesellschaft dagegen den Ursprung von Ungleichheit und Verderben: Der natürliche Mensch ist gut, die Gesellschaft macht ihn unfrei.",b:"Während Gehlen in den Institutionen die notwendige Stütze des Menschen sieht, erkennt Rousseau in der Gesellschaft die Ursache seines Verderbens."}]}];
+
+var PL_TEILE=[["Vernunft","Erkennen, was gut ist, und planen","der Wagenlenker"],["Mut","Ehre, Zorn über Unrecht, sich durchsetzen","das edle Pferd"],["Begierde","Essen, Trinken, Lust, Besitz","das wilde Pferd"]];
+var PL_SEELE={cats:[["v","Vernunft"],["m","Mut"],["b","Begierde"]],items:[
+ ["Du rechnest durch, ob du dir das neue Handy wirklich leisten kannst.","v","Abwägen und Planen ist die Sache der Vernunft."],
+ ["Du hast nachts plötzlich Heißhunger auf Chips.","b","Hunger und Lust gehören zur Begierde."],
+ ["Du ärgerst dich über eine Ungerechtigkeit und willst dich wehren.","m","Zorn über Unrecht ist der Mut, das Eifrige in der Seele."],
+ ["Du willst vor der Klasse nicht als Feigling dastehen.","m","Ehre und Ansehen treiben den Mut an."],
+ ["Du überlegst, was auf Dauer gut für dich ist.","v","Das Gute erkennen ist Aufgabe der Vernunft."],
+ ["Du willst einfach nur im Bett liegen bleiben.","b","Bequemlichkeit und Lust sind Begierde."]]};
+var PL_GABEN={cats:[["e","Epimetheus"],["p","Prometheus"],["z","Zeus"]],items:[
+ ["Fell und dicke Haut gegen Kälte","e","Epimetheus stattet die Tiere aus, damit jede Art überleben kann."],
+ ["Hufe und Krallen","e","Auch Waffen und Hufe verteilt Epimetheus, aber nur an die Tiere."],
+ ["Schnelligkeit für die Schwachen statt Stärke","e","Epimetheus gleicht aus: Wer schwach ist, bekommt Tempo oder Flügel."],
+ ["Das Feuer","p","Prometheus stiehlt es den Göttern, weil für den Menschen nichts übrig ist."],
+ ["Das handwerkliche Können","p","Zusammen mit dem Feuer bringt Prometheus die Technik."],
+ ["Scham","z","Zeus schickt Scham und Recht, damit die Menschen zusammenleben können."],
+ ["Recht","z","Recht kommt von Zeus, durch Hermes an alle Menschen verteilt."]]};
+var PL_VGL=[["Wie Gehlen","Der Mensch ist schlechter ausgestattet als die Tiere und gleicht das durch Technik und Ordnung aus."],["Anders als Gehlen","Bei Platon kommen Feuer, Technik, Scham und Recht von den Göttern. Bei Gehlen schafft der Mensch seine Kultur selbst durch Handeln."],["Wie und anders als Scheler","Beide stellen etwas über die Triebe. Platons Vernunft kann mit dem Mut wirklich herrschen, Schelers Geist ist ohnmächtig."]];
+var RS_TM={cats:[["t","Tier"],["m","Mensch"]],items:[
+ ["Die Natur steuert alles, es folgt dem Instinkt.","t","Für Rousseau ist das Tier eine kunstvolle Maschine der Natur."],
+ ["Kann den Antrieben der Natur zustimmen oder widerstehen.","m","Das ist die Freiheit, die Rousseau dem Menschen zuspricht."],
+ ["Ist nach wenigen Monaten, was es sein Leben lang bleibt.","t","So beschreibt Rousseau das Tier, im Gegensatz zur Perfektibilität."],
+ ["Kann sich vervollkommnen, aber auch tiefer fallen.","m","Perfektibilität, mit beiden Seiten."],
+ ["Würde neben bestem Fleisch verhungern, weil ihr Instinkt Körner verlangt.","t","Rousseaus Beispiel: die Taube."],
+ ["Kann sich die Lebensweise anderer abschauen und neue lernen.","m","Weil ihn kein Instinkt festlegt, kann er von allen lernen."]]};
+var RS_NG={cats:[["n","Naturzustand"],["g","Gesellschaft"]],items:[
+ ["Er sorgt für sich, so weit er es braucht.","n","Das ist die natürliche Selbstliebe, amour de soi."],
+ ["Er will besser dastehen als die anderen.","g","Eigenliebe, amour propre, entsteht erst im Vergleich."],
+ ["Mitleid hält ihn davon ab, anderen zu schaden.","n","Mitleid ist für Rousseau ein natürliches Gefühl."],
+ ["Jemand zäunt ein Stück Land ein und sagt: Das gehört mir.","g","Mit dem Eigentum beginnt für Rousseau die bürgerliche Gesellschaft und die Ungleichheit."],
+ ["Er vergleicht sich ständig mit anderen.","g","Vergleich ist der Kern der Eigenliebe."],
+ ["Er lebt ohne feste Bindungen und braucht wenig.","n","Der natürliche Mensch ist bedürfnisarm und unabhängig."]]};
+var RS_VGL=[["Wie Gehlen","Kein Instinkt legt den Menschen fest, er muss sich selbst bestimmen."],["Gegen Gehlen","Gehlen braucht Institutionen, damit der Mensch nicht untergeht. Für Rousseau verdirbt erst die Gesellschaft den natürlichen Menschen."],["Wie Scheler","Das Besondere ist Freiheit gegenüber dem Trieb: bei Scheler durch den Geist, bei Rousseau durch den freien Willen."],["Wie Plessner","Der Mensch ist nie fertig. Plessners utopischer Standort und Rousseaus Perfektibilität zeigen beide einen offenen Menschen."]];
+var PL_Q=[["Wer erzählt im Dialog „Protagoras“ den Prometheus-Mythos?",["Die Figur Protagoras","Sokrates","Prometheus selbst","Zeus"],0,"Platon lässt Protagoras erzählen. Sokrates ist zwar die Hauptfigur des Dialogs, der Mythos stammt aber von Protagoras."],
+ ["Was bekommt der Mensch im Mythos von Prometheus?",["Feuer und handwerkliches Können","Scham und Recht","Fell und Krallen","Unsterblichkeit"],0,"Scham und Recht schickt erst Zeus, weil die Menschen mit Technik allein nicht zusammenleben können."],
+ ["Wann ist die Seele nach Platon gerecht?",["Wenn die Vernunft führt und die anderen Teile ihr folgen","Wenn alle drei Teile gleich viel zu sagen haben","Wenn der Mut die Begierde ganz unterdrückt","Wenn die Begierde schweigt und nur die Vernunft bleibt"],0,"Die Begierde gehört dazu, sie soll nur nicht herrschen."],
+ ["Im Seelenwagen steht das wilde Pferd für …",["die Begierde","den Mut","die Vernunft","den Körper"],0,"Das edle Pferd ist der Mut, der Lenker die Vernunft."],
+ ["Worin unterscheidet sich der Mythos von Gehlens Mängelwesen?",["Bei Platon kommen Technik und Recht von Göttern, bei Gehlen vom Menschen selbst","Bei Platon ist der Mensch von Natur aus bestens ausgestattet","Bei Gehlen gleicht der Mensch seine Mängel durch Instinkte aus","Bei Platon braucht der Mensch nur Feuer, keine Ordnung"],0,"Gleich ist die Mängellage, verschieden ist, woher der Ausgleich kommt."]];
+var RS_Q=[["Was unterscheidet nach Rousseau den Menschen sicher vom Tier?",["Die Fähigkeit, sich zu vervollkommnen","Der größere Verstand","Die Sprache","Der aufrechte Gang"],0,"Über die Freiheit könne man streiten, über die Perfektibilität nicht, sagt Rousseau. Den Verstand nennt er gerade nicht als Grenze."],
+ ["Warum verhungert Rousseaus Taube neben einer Schale Fleisch?",["Ihr Instinkt legt fest, was sie frisst","Sie ist zu schwach","Fleisch ist giftig für sie","Sie hat keinen Hunger"],0,"Das Tier ist für Rousseau eine kunstvolle Maschine, die die Natur steuert."],
+ ["Was ist amour propre?",["Eigenliebe: sich vergleichen und besser dastehen wollen","Selbstliebe: der natürliche Trieb, sich zu erhalten","Mitleid: der Widerwille, andere leiden zu sehen","Freiheit: der Natur zustimmen oder widerstehen"],0,"Die natürliche Selbstliebe heißt amour de soi. Eigenliebe entsteht erst in der Gesellschaft."],
+ ["Wie bewertet Rousseau die Perfektibilität?",["Zwiespältig: Quelle von Fortschritt und von Unglück","Durchweg positiv: sie macht den Menschen besser","Durchweg negativ: sie ist eine Art Krankheit","Neutral: sie ändert am Menschen wenig"],0,"Sie lässt den Menschen wachsen, aber auch tiefer fallen als jedes Tier."],
+ ["Wo widersprechen sich Rousseau und Gehlen am deutlichsten?",["Gehlen hält Institutionen für nötig, Rousseau sieht in der Gesellschaft das Verderben","Gehlen sieht den Menschen instinktgesichert, Rousseau sieht ihn offen","Rousseau hält Institutionen für nötig, Gehlen sieht in ihnen das Verderben","Gehlen hält den Menschen für gut, Rousseau für von Natur aus böse"],0,"Beide gehen von einem nicht festgelegten Menschen aus und ziehen entgegengesetzte Schlüsse."]];
+
+PLANS.platon=[
+ {t:"pair",a:{t:"text",h:"Der Mensch ist seine Seele",lead:"Die Seele ist das Eigentliche, der Körper ihre Hülle.",ps:["Für Platon ist die Seele unsterblich und war schon vor der Geburt da. Im „Phaidon“ nennt er den Körper sogar ihr Gefängnis. Wer gut leben will, sorgt zuerst für die Seele."]},b:{t:"table",h:"Die drei Teile der Seele",sub:"Aus der „Politeia“.",cols:["Teil","Was er will","Im Wagen"],rows:"PL_TEILE"}},
+ {t:"wagen",h:"Der Seelenwagen",sub:"Aus dem „Phaidros“. Probier aus, was passiert, wenn die Begierde zieht."},
+ {t:"pair",a:{t:"sortN",h:"Welcher Seelenteil spricht?",sub:"Sechs Szenen aus dem Alltag. Ordne jede der Vernunft, dem Mut oder der Begierde zu.",data:"PL_SEELE"},b:{t:"namen",h:"Namen zum Einordnen"}},
+ {t:"mythos",h:"Der Prometheus-Mythos",sub:"Aus dem „Protagoras“, erzählt von der Figur Protagoras. Geh ihn Schritt für Schritt durch."},
+ {t:"pair",a:{t:"sortN",h:"Wer gibt was?",sub:"Ordne jede Gabe dem richtigen Gott zu.",data:"PL_GABEN"},b:{t:"list",h:"Brücke zu den anderen",big:1,items:"PL_VGL"}},
+ {t:"items",h:"Platons Gedanken genau",sub:"Antippen klappt auf, jeweils mit Satzbaustein."},
+ {t:"pair",a:{t:"feh"},b:{t:"check",h:"Kurz geprüft",list:"PL_Q"}}];
+PLANS.rousseau=[
+ {t:"pair",a:{t:"text",h:"Ein Gedankenexperiment",lead:"Wie wäre der Mensch ohne Gesellschaft?",ps:["Rousseau denkt sich 1755 einen Naturzustand aus, den Menschen vor aller Gesellschaft. Er sagt selbst, dass es ihn so vielleicht nie gegeben hat. Er braucht ihn, um zu sehen, was am Menschen Natur ist und was erst die Gesellschaft gemacht hat."]},b:{t:"ana"}},
+ {t:"pair",a:{t:"text",h:"Tier und Mensch",lead:"Das Tier ist eine Maschine, der Mensch ein freies Wesen.",ps:["Beim Tier steuert die Natur alles über den Instinkt. Eine Taube würde neben einer Schale mit bestem Fleisch verhungern, eine Katze auf einem Haufen Obst oder Körner.","Auch den Menschen bewegt die Natur, aber er kann <b>zustimmen oder widerstehen</b>. Darin, nicht im Verstand, liegt für Rousseau der Unterschied."]},b:{t:"sortN",h:"Tier oder Mensch?",sub:"Was sagt Rousseau über wen?",data:"RS_TM"}},
+ {t:"perf",h:"Perfektibilität",sub:"Die Fähigkeit, sich zu vervollkommnen. Schalte zwischen einem Leben und tausend Jahren um."},
+ {t:"pair",a:{t:"text",h:"Zwei Arten, sich zu lieben",lead:"Selbstliebe ist Natur, Eigenliebe kommt mit der Gesellschaft.",ps:["<b>Selbstliebe</b> (amour de soi): für sich sorgen, so weit man es braucht. <b>Mitleid</b> hält den natürlichen Menschen davon ab, anderen unnötig zu schaden.","<b>Eigenliebe</b> (amour propre): sich vergleichen und besser dastehen wollen. Daraus wachsen Neid, Ungleichheit und Abhängigkeit."]},b:{t:"sortN",h:"Naturzustand oder Gesellschaft?",sub:"Wohin gehört jede Beschreibung?",data:"RS_NG"}},
+ {t:"pair",a:{t:"list",h:"Brücke zu den anderen",big:1,items:"RS_VGL"},b:{t:"namen",h:"Namen zum Einordnen"}},
+ {t:"items",h:"Rousseaus Gedanken genau",sub:"Antippen klappt auf, jeweils mit Satzbaustein."},
+ {t:"pair",a:{t:"feh"},b:{t:"check",h:"Kurz geprüft",list:"RS_Q"}}];
+
+/* Kachelzeichen */
+(function(){function d(p,c){return '<path class="ic-gl '+(c||"ic-f")+'" d="'+p+'"/><path class="icd '+(c||"ic-f")+'" pathLength="1" d="'+p+'"/>'}
+  function A(x){return '<g class="ica">'+x+'</g>'}function c(x,y,r,cls){return '<circle class="'+cls+'" cx="'+x+'" cy="'+y+'" r="'+r+'"/>'}
+  /* Platon: Lenker mit zwei Zügeln, das edle Pferd zieht nach oben, das wilde nach unten */
+  ICON.platon=d("M30 44L112 24M30 44L112 64")+A(c(30,44,7,"ic-pb")+c(120,24,8,"ic-p")+c(120,64,8,"ic-o")+'<path class="ic-head" d="M132 20l10 -6M132 68l10 6"/>');
+  /* Rousseau: Tier bleibt auf seiner Stufe, der Mensch steigt weiter und kann auch fallen */
+  ICON.rousseau=d("M16 64C30 46 40 44 144 44","ic-ink")+d("M16 70C50 66 64 30 88 34S110 52 120 40S136 16 146 12")+A(c(146,12,3.5,"ic-p")+c(104,46,3,"ic-pb"));})();
+
+/* Auswahl lesen und anwenden */
+var BN=B.length,QN=Q.length,SPN=SPICK.length,JBASE=JAHRE.slice();
+function OPT(){var o=STORE.get("opt",null);return o&&typeof o==="object"?o:null}
+function XA(){var o=OPT()||{};return XSK.filter(function(s){return o[s.id]})}
+function findSk(id){var k=skIdx(id);if(k>=0)return SK[k];return XSK.filter(function(s){return s.id===id})[0]||null}
+var XB={platon:[["Seele (Platon)","Platon","","Der unsterbliche, eigentliche Teil des Menschen, der Körper ist nur ihre Hülle.","Im „Phaidon“ ist der Körper das Gefängnis der Seele."],["Drei Seelenteile","Platon","","Vernunft, Mut und Begierde. Gerecht ist die Seele, wenn die Vernunft führt.","„Politeia“"],["Seelenwagen","Platon","","Gleichnis: Die Vernunft lenkt zwei Pferde, den edlen Mut und die wilde Begierde.","„Phaidros“"],["Prometheus-Mythos","Platon","","Epimetheus verteilt alle Fähigkeiten an die Tiere, für den Menschen bleibt nichts. Prometheus bringt Feuer und Technik, Zeus Scham und Recht.","Erzählt von der Figur Protagoras."]],
+ rousseau:[["Naturzustand","Rousseau","","Gedachter Zustand des Menschen ohne Gesellschaft, um zu sehen, was an ihm Natur ist.","Zweiter Diskurs, 1755"],["Frei handelndes Wesen","Rousseau","","Den Menschen bewegt die Natur wie das Tier, aber er kann zustimmen oder widerstehen.","Das Tier ist eine kunstvolle Maschine."],["Perfektibilität","Rousseau","","Fähigkeit, sich zu vervollkommnen. Quelle von Fortschritt und von Unglück.","Unterscheidet den Menschen sicher vom Tier."],["Selbstliebe und Eigenliebe","Rousseau","","Amour de soi: natürliche Sorge für sich. Amour propre: Vergleich mit anderen, entsteht in der Gesellschaft.","Mitleid bremst den natürlichen Menschen."]]};
+var XSP={platon:["Platon",[["Seele","Unsterblich und das Eigentliche, der Körper ist ihre Hülle.",0],["Seelenwagen","Vernunft lenkt Mut und Begierde. Gerecht ist die Seele, wenn die Vernunft führt.",1],["Prometheus","Mensch ohne Gaben, Feuer und Technik von Prometheus, Scham und Recht von Zeus. Wie Gehlen, nur als Geschenk.",1]]],
+ rousseau:["Rousseau",[["Freiheit","Das Tier ist eine Maschine der Natur, der Mensch kann zustimmen oder widerstehen.",1],["Perfektibilität","Kann sich vervollkommnen, aber auch tiefer fallen als jedes Tier.",1],["Gesellschaft","Eigenliebe, Eigentum, Ungleichheit: Erst die Gesellschaft verdirbt ihn. Gegenbild zu Gehlen.",0]]]};
+var XJ={platon:[0,["4. Jh. v. Chr.","Platon: „Protagoras“, „Politeia“, „Phaidros“"]],rousseau:[0,["1755","Rousseau: Abhandlung über die Ungleichheit"]]};
+var XLZ={platon:{ic:"platon",k:"Platon",t:"Der Mensch ist seine Seele, die Vernunft soll lenken.",s:["Die Seele ist unsterblich und das Eigentliche, der Körper nur ihre Hülle.","Sie hat drei Teile: Vernunft, Mut und Begierde. Im Seelenwagen lenkt die Vernunft zwei Pferde, den edlen Mut und die wilde Begierde."],exl:"Der Mythos, den du kennen musst",ex:"<p>Epimetheus verteilt alle Fähigkeiten an die Tiere, für den Menschen bleibt nichts. Prometheus bringt Feuer und Technik, Zeus schickt Scham und Recht. Wie Gehlens Mängelwesen, nur gleichen hier die Götter aus.</p>",fall:"Den Mythos als Platons eigene Rede ausgeben. Erzählt wird er von der Figur Protagoras.",ac:"#e3c79b",more:"#/t/platon"},
+ rousseau:{ic:"rousseau",k:"Rousseau",t:"Frei, vervollkommnungsfähig und von der Gesellschaft verdorben.",s:["Das Tier ist eine Maschine der Natur. Der Mensch kann seiner Natur zustimmen oder widerstehen, er ist frei.","Er kann sich immer weiter vervollkommnen (Perfektibilität), aber auch tiefer fallen als jedes Tier."],exl:"Gegenbild zu Gehlen",ex:"<p>Gehlen: Ohne Institutionen geht der Mensch unter. Rousseau: Erst Gesellschaft, Vergleich und Eigentum machen ihn unfrei und ungleich.</p>",fall:"Rousseau den Verstand als Unterschied zuschreiben. Er nennt gerade Freiheit und Perfektibilität.",ac:"#8fd48a",more:"#/t/rousseau"}};
+var LZBASE=LZ.cards.slice();
+function applyOpt(){var xs=XA().map(function(s){return s.id});
+  B.length=BN;Q.length=QN;SPICK.length=SPN;
+  xs.forEach(function(id){XB[id].forEach(function(b){B.push(b)});(id==="platon"?PL_Q:RS_Q).forEach(function(q){Q.push(q)});SPICK.push(XSP[id])});
+  var J=JBASE.slice();if(xs.indexOf("platon")>=0)J.unshift(XJ.platon[1]);if(xs.indexOf("rousseau")>=0)J.splice(xs.indexOf("platon")>=0?1:0,0,XJ.rousseau[1]);JAHRE.length=0;J.forEach(function(j){JAHRE.push(j)});
+  /* Für Faule: Zusatzkarten vor den Klausuraufgaben */
+  var cs=LZBASE.slice(),at=cs.map(function(c){return c.k}).indexOf("Aufgabe 1");if(at<0)at=cs.length-1;cs.splice.apply(cs,[at,0].concat(xs.map(function(id){return XLZ[id]})));LZ.cards=cs}
+if(PARTS.length===6){PARTS.push(XPARTS[0]);PARTS.push(XPARTS[1])}
+applyOpt();
+
 /* ================= FÜR FAULE: das Wichtigste als Kartenfolge =================
    Eine Karte pro Thema: Kernsatz, zwei, drei kurze Sätze, ein Beispiel, die eine Falle.
    Wischen, tippen oder Pfeiltasten. Alle Karten liegen im selben Rasterfeld, damit sich die Höhe beim Blättern nie ändert.
@@ -2058,6 +2240,10 @@ function pageStart(pg){var nx=nextSkill();
   h+='<section class="map"><div class="sec-h"><h2>Die Karte</h2><p class="sub">Erst die Frage, dann die drei Antworten, dann das Werkzeug für die drei Klausuraufgaben. Jeder Punkt unter einem Thema ist eine richtige Antwort in Folge.</p></div>';
   var bl=[[tile(SK[0],true),toolTile("karten"),toolTile("spick")],[tile(SK[1]),tile(SK[2]),tile(SK[3]),toolTile("probe")],[tile(SK[4]),tile(SK[5]),tile(SK[6]),toolTile("uebung")]];
   BLOCKS.forEach(function(b,bi){h+='<div class="blk"><div class="blk-h"><span class="rn">'+b.n+'</span><div><h3>'+b.t+'</h3><p class="sub">'+b.s+'</p></div></div><div class="tiles">'+bl[bi].join("")+'</div></div>'});
+  var op=OPT(),xa=XA();
+  if(!op)h+=optPanel(true);
+  else if(xa.length)h+='<div class="blk xblk"><div class="blk-h"><span class="rn">IV</span><div><h3>Weitere Positionen</h3><p class="sub">Von dir dazugewählt: '+xa.map(function(s){return s.t}).join(" und ")+'</p></div></div><div class="tiles">'+xa.map(function(s){return tile(s)}).join("")+'<button class="tile optch" type="button"><span class="tt">Auswahl ändern</span><span class="tk">Platon oder Rousseau dazunehmen oder wieder weglassen.</span></button></div></div>';
+  else h+='<p class="optline">Nur Gehlen, Scheler und Plessner. <button class="lnk optch" type="button">Platon oder Rousseau dazunehmen</button></p>';
   h+='</section><section class="two"><div class="welche"><div class="sec-h"><h2>Wer sagt das?</h2><p class="sub">Die häufigste Verwechslung: einen Begriff dem falschen Autor geben. Tipp an, wer es sagt.</p></div><div id="wq" class="wq"></div></div>'+
    '<div class="fm"><div class="sec-h"><h2>Die drei in einem Satz</h2><p class="sub">Alle drei sehen die Weltoffenheit, jeder deutet sie anders.</p></div><ul class="fmean">'+
    '<li><b class="g">G</b><span><strong>Gehlen: Mangel.</strong> Unspezialisiert und instinktarm, darum muss der Mensch handeln und sich Kultur und Institutionen schaffen. Weltoffenheit ist zuerst eine Last.</span></li>'+
@@ -2065,6 +2251,7 @@ function pageStart(pg){var nx=nextSkill();
    '<li><b class="p">P</b><span><strong>Plessner: Positionalität.</strong> Der Mensch lebt aus seiner Mitte und kann zugleich neben sich treten. Weltoffenheit ist beides.</span></li></ul></div></section>';
   h+='<footer class="src">Inoffizielle Lernhilfe, ohne Gewähr. Grundlage ist gängiger Schulstoff zur philosophischen Anthropologie, recherchiert in Fachlexika und Einführungen. Angenommen sind Gehlen, Scheler und Plessner. Im Zweifel gilt, was im Unterricht besprochen wurde. Der Fortschritt bleibt nur auf deinem Gerät. <button class="lnk" id="reset" type="button">Fortschritt zurücksetzen</button></footer>';
   pg.innerHTML=h;wer(pg.querySelector("#wq"));heroCurve(pg.querySelector(".hcurve"));tilesIn(pg);MAPSEEN=true;
+  optWire(pg);
   pg.querySelector("#reset").addEventListener("click",function(){if(this.dataset.s){try{Object.keys(localStorage).forEach(function(k){if(k.indexOf("ph_")===0)localStorage.removeItem(k)})}catch(e){}MAST={};saveMast();route(true)}else{this.dataset.s=1;this.textContent="Wirklich? Noch mal tippen."}})}
 function tilesIn(pg){var ts=[].slice.call(pg.querySelectorAll(".tile.pre"));if(!("IntersectionObserver" in window)){ts.forEach(function(t){t.classList.remove("pre")});return}
   var q=0,io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting||e.boundingClientRect.width===0)return;var t=e.target;io.unobserve(t);var d=(q++%4)*110;setTimeout(function(){t.classList.add("in")},d)})},{rootMargin:"0px 0px -40px 0px"});ts.forEach(function(t){io.observe(t)})}
@@ -2084,15 +2271,15 @@ function wer(host){var deck=R.shuf(WER.concat(SO.map(function(s){return[s[0],s[1
   show()}
 
 /* ---------- Themenseite ---------- */
-function pageSkill(pg,sk){var i=skIdx(sk.id),pr=SK[i-1],nx=SK[i+1];acc(pg,sk);pg.classList.add("skill");
-  var h='<header class="hero"><div class="hero-in"><p class="kicker">Thema '+(i+1)+' von '+SK.length+', '+BLOCKS[sk.b].t+', etwa '+sk.min+' Minuten</p><h1>'+sk.t+'</h1>'+(sk.w?'<p class="werk">'+sk.w+'</p>':'')+
+function pageSkill(pg,sk){var i=skIdx(sk.id),pr=SK[i-1],nx=SK[i+1],xa=XA(),xi=xa.indexOf(sk);if(sk.x){pr=xi>0?xa[xi-1]:null;nx=xi>=0&&xi<xa.length-1?xa[xi+1]:null}acc(pg,sk);pg.classList.add("skill");
+  var h='<header class="hero"><div class="hero-in"><p class="kicker">'+(sk.x?'Zusatzthema, etwa '+sk.min+' Minuten':'Thema '+(i+1)+' von '+SK.length+', '+BLOCKS[sk.b].t+', etwa '+sk.min+' Minuten')+'</p><h1>'+sk.t+'</h1>'+(sk.w?'<p class="werk">'+sk.w+'</p>':'')+
    '<p class="kern">'+sk.kern+'</p><div class="auf"><span class="auf-h">So fragt die Klausur</span>'+sk.auf.map(function(a){return "<p>„"+a+"“</p>"}).join("")+'</div>'+
    (sk.kn?'<p class="knl"><span>Muss sitzen</span> '+sk.kn+'</p>':"")+'</div><div class="hero-m">'+dots(sk.id)+'<span class="sm">'+(mastState(sk.id)>=3?"sitzt":"noch offen")+'</span></div></header>';
   var PL=PLANS[sk.id];h+='<div class="blocks">'+PL.map(function(B_){return blk(B_,sk,false)}).join("")+'</div>';
   h+='<nav class="pn">'+(pr?'<a class="pnb prev" href="#/t/'+pr.id+'" style="--ac:'+pr.c[0]+'"><small>Zurück</small>'+pr.t+'</a>':'<a class="pnb prev" href="#/"><small>Zurück</small>Zur Karte</a>')+
-   (nx?'<a class="pnb next" href="#/t/'+nx.id+'" style="--ac:'+nx.c[0]+'"><small>Weiter mit Thema '+(i+2)+'</small>'+nx.t+'</a>':'<a class="pnb next" href="#/uebung"><small>Alles durch</small>Übungsklausur</a>')+'</nav>';
+   (nx?'<a class="pnb next" href="#/t/'+nx.id+'" style="--ac:'+nx.c[0]+'"><small>'+(sk.x?'Weiter mit dem nächsten Zusatzthema':'Weiter mit Thema '+(i+2))+'</small>'+nx.t+'</a>':sk.x?'<a class="pnb next" href="#/"><small>Zusatzthemen durch</small>Zur Karte</a>':'<a class="pnb next" href="#/uebung"><small>Alles durch</small>Übungsklausur</a>')+'</nav>';
   pg.innerHTML=h;PHX();var trs=pg.querySelector(".trs");if(trs)new Trainer(trs,sk,{noLevels:true});
-  vizIn(pg);pg.querySelectorAll(".sort2").forEach(function(x){sort2(x,sk)});pg.querySelectorAll(".chk1").forEach(function(x){checkRun(x,sk)});
+  vizIn(pg);pg.querySelectorAll(".sort2").forEach(function(x){sort2(x,sk)});pg.querySelectorAll(".chk1").forEach(function(x){checkRun(x,sk)});pg.querySelectorAll(".sortn").forEach(function(x){sortN(x,sk,window[x.dataset.d])});pg.querySelectorAll(".wagen").forEach(wagen);pg.querySelectorAll(".mythos").forEach(mythos);pg.querySelectorAll(".perfh").forEach(perf);
   pg.querySelectorAll(".sz").forEach(function(b){b.addEventListener("click",function(){try{navigator.clipboard.writeText(b.textContent)}catch(e){}b.classList.add("cp");setTimeout(function(){b.classList.remove("cp")},900)})});
   pg.querySelectorAll(".wb").forEach(function(b){b.addEventListener("click",function(){var t=b.textContent;try{navigator.clipboard.writeText(t)}catch(e){}b.classList.add("cp");funken(b);setTimeout(function(){b.classList.remove("cp")},900)})});
   pg.querySelectorAll("details.it").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)reveal(d.querySelector(".itb"))})});
@@ -2128,6 +2315,10 @@ function blk(B_,sk,inPair){var t=B_.t,cls="blk b-"+t,o="";
     '<div class="wo"><svg viewBox="0 0 160 120" aria-hidden="true"><circle class="ring open" cx="80" cy="60" r="34"/><circle class="me" cx="80" cy="60" r="5"/>'+[[62,44],[100,50],[78,88],[30,20],[132,24],[18,80],[140,96],[110,110],[46,108],[150,58],[10,46],[86,12]].map(function(q,k){return '<circle class="dt" style="--k:'+k+'" cx="'+q[0]+'" cy="'+q[1]+'" r="'+(k<3?4:3)+'"/>'}).join("")+'</svg><b>Mensch: Welt</b><span>Sterne, Zahlen, Gerechtigkeit, die eigene Vergangenheit.</span></div></div>'+
     '<p class="src2">Begriff der Umwelt nach Uexküll, 1909. Weltoffen nennen den Menschen alle drei.</p>';
   else if(t==="folgen")o=secH(B_.h)+'<div class="folgen vz">'+[["Mängelwesen","feste Ordnungen, starke Institutionen","g"],["freies Geistwesen","Selbstbestimmung","s"]].map(function(r){return '<div class="fo f'+r[2]+'"><b>'+r[0]+'</b><svg viewBox="0 0 60 12" aria-hidden="true"><path d="M2 6h52M48 1l6 5-6 5"/></svg><span>'+r[1]+'</span></div>'}).join("")+'</div><p class="lead-s">Genau danach fragst du im Urteil: Was folgt aus diesem Bild, und will man das?</p>';
+  else if(t==="sortN")o=secH(B_.h,B_.sub)+'<div class="sortn" data-d="'+B_.data+'"></div>';
+  else if(t==="wagen")o=secH(B_.h,B_.sub)+'<div class="wagen"></div>';
+  else if(t==="mythos")o=secH(B_.h,B_.sub)+'<div class="mythos"></div>';
+  else if(t==="perf")o=secH(B_.h,B_.sub)+'<div class="perfh"></div>';
   else if(t==="feh")o=secH("Hier gehen Punkte verloren")+'<div class="fl">'+sk.feh.filter(function(_,k){return !(B_.skip&&B_.skip.indexOf(k)>=0)}).map(function(f){return '<div class="fe"><b>'+f[0]+'</b><p>'+f[1]+'</p></div>'}).join("")+'</div>';
   else if(t==="trainer")o='<div class="trs"></div>';
   else if(t==="check")o=secH(B_.h,B_.list?G_(B_.list).length+" Fragen, dann ist Schluss.":B_.n+" Fragen, dann ist Schluss.")+'<div class="chk1" data-list="'+(B_.list||"")+'" data-from="'+(B_.from||"")+'" data-n="'+(B_.n||0)+'" data-pre="'+(B_.pre||"")+'"></div>';
@@ -2135,6 +2326,70 @@ function blk(B_,sk,inPair){var t=B_.t,cls="blk b-"+t,o="";
 function setSitzt(id){var m=mast(id);if(m.best<3){m.best=3;m.st=Math.max(m.st,3);saveMast()}}
 var VIO=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");VIO.unobserve(e.target)}})},{threshold:.35}):null;
 function vizIn(pg){pg.querySelectorAll(".vz").forEach(function(v){if(RM||!VIO)v.classList.add("on");else VIO.observe(v)})}
+/* ---------- Auswahl der Zusatzthemen ---------- */
+function optPanel(first){var o=OPT()||{};return '<div class="optp'+(first?" first":"")+'"><div class="optp-h"><h3>'+(first?"Kommen bei dir noch andere Positionen dran?":"Welche Positionen lernst du?")+'</h3><p class="sub">Gehlen, Scheler und Plessner sind immer dabei. Nimm dazu, was ihr im Unterricht noch hattet. Die Auswahl bleibt gespeichert und lässt sich jederzeit ändern.</p></div><div class="optc">'+
+  XSK.map(function(s){return '<button type="button" class="optb'+(o[s.id]?" on":"")+'" data-o="'+s.id+'" aria-pressed="'+(o[s.id]?"true":"false")+'" style="--ac:'+s.c[0]+'"><span class="optic"><svg viewBox="0 0 160 84" class="ic" aria-hidden="true">'+ICON[s.id]+'</svg></span><span class="optt"><b>'+s.t+'</b><small>'+(s.id==="platon"?"Seele, Seelenwagen, Prometheus-Mythos":"Freiheit, Perfektibilität, Naturzustand")+'</small></span><i class="optk" aria-hidden="true"></i></button>'}).join("")+
+  '</div><div class="optf"><button class="btn pri optsave" type="button">'+(first?"Auswahl speichern":"Speichern")+'</button>'+(first?'<button class="btn optnone" type="button">Nur die drei</button>':'<button class="btn optcancel" type="button">Abbrechen</button>')+'</div></div>'}
+function optWire(pg){function bind(box){if(!box)return;var sel={};box.querySelectorAll(".optb").forEach(function(b){sel[b.dataset.o]=b.classList.contains("on");b.onclick=function(){sel[b.dataset.o]=!sel[b.dataset.o];b.classList.toggle("on",sel[b.dataset.o]);b.setAttribute("aria-pressed",sel[b.dataset.o]?"true":"false");if(sel[b.dataset.o])funken(b)}});
+    function save(o){STORE.set("opt",o);optChanged()}
+    var sv=box.querySelector(".optsave"),nn=box.querySelector(".optnone"),cc=box.querySelector(".optcancel");if(sv)sv.onclick=function(){save(sel)};if(nn)nn.onclick=function(){save({platon:false,rousseau:false})};
+    if(cc)cc.onclick=function(){var r=box.getBoundingClientRect();box.remove();if(pg._optHost)pg._optHost.hidden=false}}
+  bind(pg.querySelector(".optp"));
+  pg.querySelectorAll(".optch").forEach(function(b){b.onclick=function(){var host=b.closest(".xblk")||b.closest(".optline");if(pg.querySelector(".optp"))return;var w=document.createElement("div");w.innerHTML=optPanel(false);var p=w.firstChild;host.parentNode.insertBefore(p,host);host.hidden=true;pg._optHost=host;bind(p);reveal(p)}})}
+function optChanged(){applyOpt();["karten","probe","spick","kurz"].forEach(function(k){if(PAGES[k]){PAGES[k].remove();delete PAGES[k]}});
+  try{localStorage.removeItem(LZKEY)}catch(e){}var y=scrollY;route(true);scrollTo(0,y)}
+/* Sortieren in mehrere Kästen */
+function sortN(box,sk,D){var order=R.shuf(D.items.map(function(_,k){return k})),i=0,ok=0,N=D.items.length,lab={};D.cats.forEach(function(c){lab[c[0]]=c[1]});
+  function show(){if(i>=N){box.innerHTML='<div class="s2-end"><p class="big-n">'+ok+'<small>von '+N+'</small></p><p>'+(ok===N?"Alle richtig.":ok>=N-1?"Fast. Schau dir die Begründung der falschen noch mal an.":"Lies die Erklärungen und versuch es noch einmal.")+'</p><button class="btn" type="button">Noch einmal</button></div>';
+      if(ok===N)funken(box.querySelector(".big-n"));box.querySelector("button").onclick=function(){order=R.shuf(order);i=0;ok=0;show()};return}
+    var g=D.items[order[i]];box.innerHTML='<div class="s2"><p class="s2-c">'+(i+1)+' von '+N+'</p><p class="s2-q">'+g[0]+'</p><div class="s2-b n'+D.cats.length+'">'+D.cats.map(function(c){return '<button type="button" class="btn" data-v="'+c[0]+'">'+c[1]+'</button>'}).join("")+'</div><p class="s2-fb" aria-live="polite"></p></div>';
+    var fb=box.querySelector(".s2-fb"),done=false;box.querySelectorAll(".s2-b .btn").forEach(function(b){b.onclick=function(){if(done)return;done=true;var r=b.dataset.v===g[1];if(r)ok++;
+      b.classList.add(r?"right":"wrong");if(!r)box.querySelector('[data-v="'+g[1]+'"]').classList.add("right");fb.innerHTML=(r?"Stimmt. ":"Das ist "+lab[g[1]]+". ")+g[2];if(r)funken(b);else shake(b);
+      var nx=el("button","btn pri",i+1<N?"Nächste":"Auswertung");nx.type="button";nx.onclick=function(){i++;show()};fb.after(nx);reveal(fb)}})}
+  show()}
+/* Platon: Seelenwagen zum Ausprobieren */
+var SWG_CAP={start:"Tipp an, was passiert. Die Zügel gehen vom Lenker zu beiden Pferden.",zieht:"Die Begierde zieht nach unten. Lässt die Vernunft locker, reißt das wilde Pferd den Wagen aus der Bahn.",mut:"Der Mut stellt sich auf die Seite der Vernunft und zieht dagegen. Allein lenken kann er aber nicht.",lenkt:"Die Vernunft hält die Zügel, beide Pferde laufen in eine Richtung. So sieht für Platon eine gerechte Seele aus."};
+function arrowG(cls,len){return '<g class="swa '+cls+'"><path class="swline" d="M162 120H'+(150+len)+'"/><path class="swhead" d="M'+(150+len-14)+' 112L'+(150+len)+' 120L'+(150+len-14)+' 128"/></g>'}
+function wagen(box){box.innerHTML='<div class="swg"><svg viewBox="0 0 600 240" aria-label="Seelenwagen als Kräftediagramm">'+
+  '<g class="swcourse"><path class="swcl" d="M150 120H580"/><text class="swt dim swk" x="578" y="112" text-anchor="end">Kurs</text></g>'+
+  arrowG("hm",250)+arrowG("hb",250)+
+  '<circle class="swlk" cx="150" cy="120" r="12"/><text class="swt acc" x="150" y="94" text-anchor="middle">Vernunft</text><text class="swt dim" x="150" y="152" text-anchor="middle">lenkt</text>'+
+  '<text class="swt lm rl" x="474" y="36">Mut</text><text class="swt dim rl" x="474" y="53">das edle Pferd</text><text class="swt lb rl" x="474" y="204">Begierde</text><text class="swt dim rl" x="474" y="221">das wilde Pferd</text></svg>'+
+  '<div class="swctl"><button type="button" class="btn" data-s="zieht">Die Begierde zieht</button><button type="button" class="btn" data-s="mut">Der Mut hilft</button><button type="button" class="btn pri" data-s="lenkt">Die Vernunft lenkt</button></div><p class="swcap" aria-live="polite">'+SWG_CAP.start+'</p></div>';
+  var g={hm:box.querySelector(".hm"),hb:box.querySelector(".hb"),c:box.querySelector(".swcourse")},cap=box.querySelector(".swcap"),sv=box.querySelector("svg");
+  var ST={start:{hm:[-14,1],hb:[14,1],c:[0,1]},zieht:{hm:[-12,.75],hb:[18,1.12],c:[8,1]},mut:{hm:[-20,1.18],hb:[18,1.08],c:[4,1]},lenkt:{hm:[-3,1],hb:[3,1],c:[0,1]}};
+  function tf(v){return "rotate("+v[0]+"deg) scale("+v[1]+",1)"}var cur=ST.start;
+  Object.keys(g).forEach(function(k){g[k].style.transform=tf(cur[k])});
+  function go(n){var to=ST[n];Object.keys(g).forEach(function(k){var a=tf(cur[k]),b=tf(to[k]);g[k].style.transform=b;
+      if(!RM)g[k].animate(n==="zieht"&&k==="hb"?[{transform:a},{transform:"rotate("+(to[k][0]+4)+"deg) scale("+(to[k][1]+.06)+",1)",offset:.6},{transform:b}]:[{transform:a},{transform:b}],{duration:n==="zieht"?820:620,easing:"cubic-bezier(.2,0,0,1)"})});
+    cur=to;sv.dataset.s=n;cap.textContent=SWG_CAP[n]}
+  box.querySelectorAll(".swctl .btn").forEach(function(b){b.onclick=function(){go(b.dataset.s);box.querySelectorAll(".swctl .btn").forEach(function(x){x.classList.toggle("on",x===b)})}})}
+/* Platon: Prometheus-Mythos in vier Schritten */
+var MYTH=[["Epimetheus verteilt","Epimetheus verteilt die Fähigkeiten an die Tiere: Schnelligkeit, Stärke, Fell, Hufe, Krallen. Jede Art bekommt, was sie zum Überleben braucht."],
+ ["Für den Menschen bleibt nichts","Als der Mensch an der Reihe ist, ist alles verteilt. Er steht nackt, unbeschuht, unbedeckt und unbewaffnet da."],
+ ["Prometheus bringt Feuer und Technik","Prometheus stiehlt den Göttern das Feuer und das handwerkliche Können. Jetzt kann der Mensch überleben, aber die Menschen leben verstreut und tun einander Unrecht."],
+ ["Zeus schickt Scham und Recht","Zeus lässt durch Hermes allen Menschen Scham und Recht bringen. Erst damit können sie in Städten zusammenleben. Bei Gehlen hieße das: Mangel, Handeln, Kultur, Institutionen."]];
+function mythos(box){var A=[[70,"Tempo"],[150,"Kraft"],[230,"Fell"],[310,"Krallen"]];
+  box.innerHTML='<div class="myth"><svg viewBox="0 0 600 230" aria-label="Prometheus-Mythos als Schema"><text class="swt" x="190" y="40" text-anchor="middle">die Tiere</text>'+
+   A.map(function(a,k){return '<g transform="translate('+a[0]+' 112)"><circle class="mya" r="20"/><circle class="myin" r="7" style="--k:'+k+'"/><text class="swt dim" y="46" text-anchor="middle">'+a[1]+'</text></g>'}).join("")+
+   '<path class="mysep" d="M370 40V190"/><text class="swt" x="470" y="40" text-anchor="middle">der Mensch</text>'+
+   '<g class="mg m4"><circle class="myh2" cx="410" cy="112" r="13"/><circle class="myh2" cx="530" cy="112" r="13"/><path class="mybond" d="M423 112H448M492 112H517"/><text class="swt acc" x="470" y="218" text-anchor="middle">Scham und Recht</text></g>'+
+   '<circle class="myh" cx="470" cy="112" r="20"/><text class="swt dim myq" x="470" y="117" text-anchor="middle">?</text>'+
+   '<g class="mg m3"><rect class="myf" x="446" y="148" width="14" height="14" rx="2" transform="rotate(45 453 155)"/><rect class="myf" x="480" y="148" width="14" height="14" rx="2" transform="rotate(45 487 155)"/><text class="swt dim" x="470" y="192" text-anchor="middle">Feuer, Technik</text></g></svg>'+
+   '<div class="myb"><div class="myd">'+MYTH.map(function(_,k){return '<i data-k="'+k+'"></i>'}).join("")+'</div><h4 class="myt"></h4><p class="myx"></p><div class="row"><button class="btn myp" type="button">Zurück</button><button class="btn pri myn" type="button">Weiter im Mythos</button></div></div></div>';
+  var st=0,sv=box.querySelector("svg"),t=box.querySelector(".myt"),x=box.querySelector(".myx"),dots=[].slice.call(box.querySelectorAll(".myd i")),pb=box.querySelector(".myp"),nb=box.querySelector(".myn");
+  function show(){sv.setAttribute("class","s"+(st+1));t.textContent=MYTH[st][0];x.textContent=MYTH[st][1];dots.forEach(function(d,k){d.classList.toggle("on",k<=st)});pb.disabled=st===0;nb.textContent=st===MYTH.length-1?"Noch mal von vorn":"Weiter im Mythos"}
+  pb.onclick=function(){if(st>0){st--;show()}};nb.onclick=function(){st=st<MYTH.length-1?st+1:0;show()};show()}
+/* Rousseau: Perfektibilität als Verlauf */
+function perf(box){var P=[["M50 214C88 150 110 128 150 124L560 124","M50 214C130 206 170 164 240 144S360 92 420 98S500 72 560 58","Tier: nach Monaten fertig","Mensch: lernt sein Leben lang"],
+  ["M50 124L560 124","M50 206C150 196 220 122 300 104S380 150 420 172S500 70 560 42","Tierart: bleibt gleich","Menschheit: wächst, kann aber abstürzen"]];
+  box.innerHTML='<div class="perf"><div class="seg perfseg"><button type="button" class="on" data-m="0">Ein Leben</button><button type="button" data-m="1">Tausend Jahre</button></div><svg viewBox="0 0 600 250" aria-label="Perfektibilität"><path class="pax" d="M50 18V226H580"/><text class="swt pax2" x="56" y="16">Entwicklung</text><text class="swt" x="578" y="244" text-anchor="end">Zeit</text>'+
+   '<path class="pt pT" pathLength="1"/><path class="pt pM" pathLength="1"/><circle class="pdip" r="6"/><text class="swt pLT" x="160" y="114"></text><text class="swt acc pLM" x="556" y="20" text-anchor="end"></text></svg><p class="swcap pcap"></p></div>';
+  var sv=box.querySelector("svg"),T=sv.querySelector(".pT"),Mp=sv.querySelector(".pM"),lt=sv.querySelector(".pLT"),lm=sv.querySelector(".pLM"),dip=sv.querySelector(".pdip"),cap=box.querySelector(".pcap");
+  function set(m){var p=P[m];[T,Mp].forEach(function(e,k){e.setAttribute("d",p[k]);if(!RM)e.animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:900,delay:k*180,easing:"cubic-bezier(.45,0,.25,1)",fill:"backwards"})});
+    lt.textContent=p[2];lm.textContent=p[3];lt.setAttribute("x",m?60:556);lt.setAttribute("y",m?114:146);lt.setAttribute("text-anchor",m?"start":"end");dip.setAttribute("cx",420);dip.setAttribute("cy",m?172:98);dip.style.opacity=m?1:0;
+    cap.textContent=m?"Über Generationen bleibt jede Tierart, wie sie war. Die Menschheit entwickelt sich weiter, kann aber auch abstürzen. Für Rousseau ist das die Kehrseite der Perfektibilität.":"Ein Tier ist nach wenigen Monaten, was es sein Leben lang bleibt. Der Mensch lernt sein Leben lang weiter."}
+  box.querySelectorAll(".perfseg button").forEach(function(b){b.onclick=function(){box.querySelectorAll(".perfseg button").forEach(function(x){x.classList.toggle("on",x===b)});set(+b.dataset.m)}});set(0)}
 /* Sortieren: graduell oder wesentlich */
 function sort2(box,sk){var order=R.shuf(GW.map(function(_,k){return k})),i=0,ok=0;
   function show(){if(i>=order.length){box.innerHTML='<div class="s2-end"><p class="big-n">'+ok+'<small>von '+order.length+'</small></p><p>'+(ok===order.length?"Alle richtig. Damit hast du die Grundfrage des ganzen Themas im Griff.":ok>=6?"Fast. Schau dir die Begründungen der falschen noch mal an.":"Lies dir noch mal durch, was graduell und wesentlich heißt, und versuch es erneut.")+'</p><button class="btn" type="button">Noch einmal</button></div>';
@@ -2159,7 +2414,7 @@ function checkRun(box,sk){var list=box.dataset.list,from=box.dataset.from,n=+box
   build();show()}
 
 /* ---------- Karteikarten ---------- */
-function pageKarten(pg){acc(pg,{c:TOOLS.karten.c});pg.classList.add("karten");var CAT=["Alle","Grundbegriffe","Gehlen","Scheler","Plessner"],cat="Alle",K=STORE.get("karten",{}),deck=[],i=0,flipped=false;
+function pageKarten(pg){acc(pg,{c:TOOLS.karten.c});pg.classList.add("karten");var CAT=["Alle","Grundbegriffe","Gehlen","Scheler","Plessner"].concat(XA().map(function(x){return x.id==="platon"?"Platon":"Rousseau"})),cat="Alle",K=STORE.get("karten",{}),deck=[],i=0,flipped=false;
   pg.innerHTML='<header class="hero slim"><div class="hero-in"><p class="kicker">Antippen dreht um, dann sagst du ehrlich, ob es sitzt</p><h1>Karteikarten</h1></div></header><section class="kk"><div class="chips kc"></div><div class="kk-stat"></div><div class="kk-stage"></div><div class="row kk-b"><button class="btn" type="button" data-a="no">Nochmal</button><button class="btn pri" type="button" data-a="ok">Sitzt</button></div></section>';
   var chips=pg.querySelector(".kc"),stage=pg.querySelector(".kk-stage"),stat=pg.querySelector(".kk-stat");
   CAT.forEach(function(c){var b=el("button","chip"+(c===cat?" on":""),c);b.type="button";b.onclick=function(){cat=c;chips.querySelectorAll(".chip").forEach(function(x){x.classList.toggle("on",x===b)});build()};chips.appendChild(b)});
@@ -2206,7 +2461,7 @@ function pageSpick(pg){acc(pg,{c:TOOLS.spick.c});pg.classList.add("spick");
   pg.innerHTML=h;pg.querySelector("#prt").onclick=function(){window.print()}}
 
 /* ---------- Router ---------- */
-function parse(){var h=location.hash.replace(/^#\/?/,"");var p=h.split("/");if(p[0]==="t"&&skIdx(p[1])>=0)return{k:"t/"+p[1],sk:SK[skIdx(p[1])]};if(["karten","probe","uebung","spick","kurz"].indexOf(p[0])>=0)return{k:p[0]};return{k:""}}
+function parse(){var h=location.hash.replace(/^#\/?/,"");var p=h.split("/");if(p[0]==="t"&&findSk(p[1]))return{k:"t/"+p[1],sk:findSk(p[1])};if(["karten","probe","uebung","spick","kurz"].indexOf(p[0])>=0)return{k:p[0]};return{k:""}}
 function route(force){var r=parse(),key=r.k||"start";var old=CUR;if(force&&PAGES[key]){PAGES[key].remove();delete PAGES[key]}
   var pg=PAGES[key];if(!pg){pg=el("section","page");pg.dataset.r=key;APP.appendChild(pg);PAGES[key]=pg;pg.hidden=true;
     if(key==="start")pageStart(pg);else if(r.sk)pageSkill(pg,r.sk);else if(key==="karten")pageKarten(pg);else if(key==="probe")pageProbe(pg);else if(key==="uebung")pageUebung(pg);else if(key==="spick")pageSpick(pg);else if(key==="kurz")pageLazy(pg)}
